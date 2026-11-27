@@ -5,7 +5,7 @@ Understand how software works under the hood.
 
 Aspiring Systems Programmer · C · Linux · Computer Systems
 
-[personal website](https://koneissa.com) · [X](https://x.com/@xkoneissa) · [LinkedIn](https://www.linkedin.com/in/koneissa).
+[Personal website](https://koneissa.com) · [X](https://x.com/@xkoneissa) · [LinkedIn](https://www.linkedin.com/in/koneissa).
 
 <img width="480" height="268" alt="Suggestion" src="https://github.com/user-attachments/assets/c9893c3b-062f-426a-a0cd-31eaf1cd338c" />
 <!-- <img width="480" height="268" alt="Suggestion" src="./ban.gif" /> -->
