@@ -1,7 +1,7 @@
 [![Profile views](https://komarev.com/ghpvc/?username=sly-codes&label=Profile%20views&color=0e75b6&style=flat)](https://github.com/sly-codes)
 [![website](https://img.shields.io/badge/website-koneissa.com-0e75b6?style=flat)](https://koneissa.com)
 
-understand how software works under the hood.
+Understand how software works under the hood.
 
 Aspiring Systems Programmer | C - Linux - Computer Systems
 
