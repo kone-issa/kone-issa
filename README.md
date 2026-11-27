@@ -3,7 +3,7 @@
 
 Understand how software works under the hood.
 
-Aspiring Systems Programmer | C - Linux - Computer Systems
+Aspiring Systems Programmer · C · Linux · Computer Systems
 
 links: [personal website](https://koneissa.com) - [X](https://x.com/@xkoneissa) - [LinkedIn](https://www.linkedin.com/in/koneissa).
 
