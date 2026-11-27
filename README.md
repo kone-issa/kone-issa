@@ -1,5 +1,5 @@
 [![Profile views](https://komarev.com/ghpvc/?username=sly-codes&label=Profile%20views&color=0e75b6&style=flat)](https://github.com/sly-codes)
-[![website](https://img.shields.io/badge/website-slyissa.nocerv.com-0e75b6?style=flat)](https://koneissa.com)
+[![website](https://img.shields.io/badge/website-koneissa.com-0e75b6?style=flat)](https://koneissa.com)
 
 Building things from the ground up. One problem at a time.
 
